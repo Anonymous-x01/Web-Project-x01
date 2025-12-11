@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Products - Products</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  background: #007bff;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+}
+
+.nav a.active {
+  color: #007bff;
+}
+
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-btn {
+  font-size: 28px;
+  display: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    background: white;
+    padding: 15px;
+    position: absolute;
+    right: 20px;
+    top: 70px;
+    width: 150px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  #menu-toggle:checked + .menu-btn + .nav {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
+
+.products-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+footer {
+  margin-top: 350px;
+  text-align: center;
+  padding: 20px;
+  background: white;
+  color: #333;
+}
+</style>
+
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">DP</div>
+
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-btn">&#9776;</label>
+
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="products-section">
+  <h2>Our Digital Products</h2>
+
+  <div class="product-grid">
+    <div class="product-card">
+      Template Pack — $9 (5% OFF)
+    </div>
+
+    <div class="product-card">
+      Icon Bundle — $9 (5% OFF)
+    </div>
+
+    <div class="product-card">
+      Guide Ebook — $9 (5% OFF)
+    </div>
+
+    <div class="product-card">
+      Plugin Tool — $9 (5% OFF)
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  2025 Digital Products. All Rights Reserved.
+</footer>
+
+</body>
+</html>

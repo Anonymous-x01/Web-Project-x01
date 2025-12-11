@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Products - Home</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  background: #007bff;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+}
+
+.nav a.active {
+  color: #007bff;
+}
+
+
+#menu-toggle {
+  display: none;
+}
+
+.menu-btn {
+  font-size: 28px;
+  display: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    background: white;
+    padding: 15px;
+    position: absolute;
+    right: 20px;
+    top: 70px;
+    width: 150px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  #menu-toggle:checked + .menu-btn + .nav {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 28px;
+}
+
+.btn, .btn-outline {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin: 10px;
+}
+
+.btn {
+  background: #007bff;
+  color: white;
+}
+
+.btn-outline {
+  border: 2px solid #007bff;
+  color: #007bff;
+}
+
+
+footer {
+  margin-top: 270px;
+  text-align: center;
+  padding: 20px;
+  background: white;
+  color: #333;
+}
+</style>
+
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">DP</div>
+
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-btn">&#9776;</label>
+
+  <nav class="nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Sell Your Digital Products Easily</h1>
+  <p>Start selling digital items with a clean, responsive, and modern layout.</p>
+
+  <div class="buttons">
+    <a href="products.html" class="btn">Explore Now</a>
+    <a href="contact.html" class="btn-outline">Join / Contact</a>
+  </div>
+</section>
+
+<footer>
+   2025 Digital Products. All Rights Reserved.
+</footer>
+
+</body>
+</html>
